@@ -22,4 +22,4 @@ You also have access to node.js, but this is a C# project, so you know...
 
 The final code should be clean, efficient, and short.
 
-You should use `text-replacements.md` and `clipboard-fusion-api-reference-2026-05-27.md` for reference.
+Use of `references/homoglyphs.jsonc` as the bible for replacements, with the first in each array being the best match, and `clipboard-fusion-api-reference-2026-05-27.md` for Clipboard Fusion API usage.
