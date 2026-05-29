@@ -8,7 +8,7 @@ public static class ClipboardFusionHelper
 {
     private static readonly Dictionary<string, string> HomoglyphReplacements = new Dictionary<string, string>
     {
-{{HOMOGLYPH_REPLACEMENTS}}
+/* __HOMOGLYPH_REPLACEMENTS__ */
     };
 
     /// <summary>
@@ -28,7 +28,8 @@ public static class ClipboardFusionHelper
     /// Replaces characters in the input text with their homoglyph equivalents.
     /// </summary>
     /// <param name="inputText">The text to be converted.</param>
-    /// <returns>The converted text with homoglyphs replaced.</returns>
+    /// <returns>The converted text with characters replaced with their
+    /// homoglyphs where possible.</returns>
     public static string? ConvertText(string inputText)
     {
         /* StringBuilder to hold the resulting string */

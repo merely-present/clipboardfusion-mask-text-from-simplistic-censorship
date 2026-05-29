@@ -15,13 +15,13 @@ for (const key in homoglyphs) {
         // Escaping key and value for C# string literal
         const keyEscaped = key.replace(/\\/g, '\\\\').replace(/"/g, '\\"');
         const valueEscaped = replacements[0].replace(/\\/g, '\\\\').replace(/"/g, '\\"');
-        dictEntries.push(`            { "${keyEscaped}", "${valueEscaped}" }`);
+        dictEntries.push(`${' '.repeat(8)}{ "${keyEscaped}", "${valueEscaped}" }`);
     }
 }
 
-const templatePath = path.join(__dirname, '../src/main.cs.j2');
+const templatePath = path.join(__dirname, '../src/main.template.cs');
 const csTemplate = fs.readFileSync(templatePath, 'utf8');
-const finalCode = csTemplate.replace('{{HOMOGLYPH_REPLACEMENTS}}', dictEntries.join(',\n'));
+const finalCode = csTemplate.replace('/* __HOMOGLYPH_REPLACEMENTS__ */', dictEntries.join(',\n'));
 
 fs.writeFileSync(path.join(__dirname, '../output/main.cs'), finalCode);
 console.log('output/main.cs generated successfully.');
