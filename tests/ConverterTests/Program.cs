@@ -16,11 +16,10 @@ class Program
 
     static void TestConvertText_BasicMapping()
     {
-        // ' ' maps to 'ᅟ'
+        // 'P' maps to 'Ρ'
         // '!' maps to 'ǃ'
-        // 'A' maps to 'А' (Cyrillic A - if mapping exists)
+        AssertEqual("Ρ", ClipboardFusionHelper.ConvertText("P"));
         AssertEqual("ǃ", ClipboardFusionHelper.ConvertText("!"));
-        AssertEqual("ᅟ", ClipboardFusionHelper.ConvertText(" "));
     }
     
     static void TestConvertText_NoMappingFallback()

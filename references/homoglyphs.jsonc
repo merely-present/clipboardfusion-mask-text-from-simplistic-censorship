@@ -41,9 +41,9 @@
     "９"
   ],
   " ": [
-    "ᅟ",
-    "ᅠ",
-    "ㅤ"
+    " ",
+    " ",
+    "　"
   ],
   "!": [
     "ǃ",
@@ -52,6 +52,10 @@
   "\"": [
     "″",
     "＂"
+  ],
+  "#": [
+    "＃",
+    "⋕"
   ],
   "$": [
     "＄"
@@ -63,17 +67,22 @@
     "＆"
   ],
   "'": [
-    "＇"
+    "ʹ",
+    "ʹ",
+    "՚"
   ],
   "(": [
+    "(", // There is no left parenthesis homoglyph that is good enough.
     "（",
     "﹝"
   ],
   ")": [
+    ")", // There is no right parenthesis homoglyph that is good enough.
     "）",
     "﹞"
   ],
   "*": [
+    "*", // There is no asterisk homoglyph that is good enough.
     "＊",
     "⁎"
   ],
@@ -92,10 +101,10 @@
     "․"
   ],
   "/": [
-    "／",
+    "╱",
     "∕",
-    "⁄",
-    "╱"
+    "／",
+    "⁄"
   ],
   ":": [
     "꞉",
@@ -123,12 +132,15 @@
     "＠"
   ],
   "[": [
+    "[", // There is no left square bracket homoglyph that is good enough.
     "［"
   ],
   "\\": [
+    "\\", // There is no backslash homoglyph that is good enough.
     "＼"
   ],
   "]": [
+    "]", // There is no right square bracket homoglyph that is good enough.
     "］"
   ],
   "^": [
@@ -147,6 +159,7 @@
     "α"
   ],
   "b": [
+    "b", // There is no lowercase b homoglyph that is good enough.
     "Ь",
     "ｂ"
   ],
@@ -232,6 +245,7 @@
     "ｓ"
   ],
   "t": [
+    "t", // There is no lowercase t homoglyph that is good enough.
     "τ",
     "ｔ"
   ],
@@ -262,6 +276,7 @@
     "z" // There is no lowercase z homoglyph that is good enough.
   ],
   "{": [
+    "{", // There is no left curly bracket homoglyph that is good enough.
     "｛"
   ],
   "|": [
@@ -270,6 +285,7 @@
     "｜"
   ],
   "}": [
+    "}", // There is no right curly bracket homoglyph that is good enough.
     "｝"
   ],
   "~": [
