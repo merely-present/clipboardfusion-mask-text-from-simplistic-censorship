@@ -1,0 +1,10 @@
+{
+  "name": "clipboardfusion-homoglyph-code-point-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ClipboardFusion macro that edits text from the clipboard or text supplied by the clipboard manager, replacing all characters with homoglyphs if eligible.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "npm run build && dotnet run --project tests/ConverterTests"
+  }
+}
