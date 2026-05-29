@@ -1,0 +1,22 @@
+{
+	"Architecture Decision Record": {
+		"scope": "markdown",
+		"prefix": "adr",
+		"description": "Create an Architecture Decision Record",
+		"body": [
+			"# ${1:Decision Title}",
+			"",
+			"**Date:** $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE $CURRENT_HOUR:$CURRENT_MINUTE $CURRENT_TIMEZONE_OFFSET",
+			"**Status:** ${2|Proposed,Accepted,Deprecated|}",
+			"",
+			"## Decision",
+			"",
+			"- ${3:What was decided.}",
+			"",
+			"## Why",
+			"",
+			"- ${4:Reason one}",
+			"- $0"
+		]
+	}
+}
